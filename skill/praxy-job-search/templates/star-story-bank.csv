@@ -1,0 +1,14 @@
+Competency,Prompt,Situation,Task,Action (what I did),Result (my number or link),Reflection,Length in seconds,Self-score (1-4),Roles it fits
+Example: Tight deadline,Tell me about a time you had too much to do and too little time.,"Final-year internship at a logistics start-up; a client moved its quarterly review forward by a week.",I owned the delivery-delay report that normally took me five working days.,"Asked what the client actually used and dropped four unused sections; wrote a short SQL query instead of copying data by hand; sent my manager a draft on day two.","Report sent in 3 days; client adopted the shorter format; monthly prep cut from about 6 hours to 2.",I now ask what a report is used for before I build it.,115,3,"Data analyst, operations, business analyst"
+Conflict,Tell me about a time you disagreed with a teammate or manager.,,,,,,,,
+Failure or mistake,Tell me about a time something you worked on did not go to plan.,,,,,,,,
+Leadership or initiative,Tell me about a time you took the lead without being asked.,,,,,,,,
+Tight deadline,Tell me about a time you had too much to do and too little time.,,,,,,,,
+Ambiguity,Tell me about a time you had to work without clear instructions.,,,,,,,,
+Customer or stakeholder,"Tell me about a time you handled a difficult customer, client or stakeholder.",,,,,,,,
+Teamwork,Tell me about a time you helped a team reach a goal it was struggling with.,,,,,,,,
+Problem solving,Tell me about a time you found the cause of a problem and fixed it.,,,,,,,,
+Learning something fast,Tell me about a time you had to learn a new tool or skill quickly.,,,,,,,,
+Persuasion or influence,Tell me about a time you changed someone's mind without having authority over them.,,,,,,,,
+Attention to detail,Tell me about a time you caught a mistake before it caused a problem.,,,,,,,,
+Handling feedback,Tell me about a time you received critical feedback and what you did with it.,,,,,,,,

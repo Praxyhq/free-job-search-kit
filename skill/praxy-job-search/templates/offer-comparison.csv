@@ -1,0 +1,27 @@
+Item,What to check,Offer A,Offer B,Offer C,Notes
+Company and role,Exact job title as written in the letter,"Example: Northwind Retail, Data Analyst","Example: Bluepeak Fintech, Business Analyst",,Fictional example values. Delete them and add your own.
+"CTC (per year, INR)",The single big number in the letter,"8,00,000","7,50,000",,CTC is not take-home pay
+"Fixed gross (per month, INR)",Salary paid every month before deductions,"55,000","57,500",,Ask HR for a sample payslip
+"Employee PF (per month, INR)","12% of basic pay, or the figure on the sample payslip","3,000","3,000",,Enter 0 if PF is not deducted
+"Professional tax (per month, INR)",Set by your state; usually 0 to 200 a month,200,200,,Enter 0 if your state has none
+"In-hand before income tax (per month, INR)",Calculated for you: fixed gross minus employee PF and professional tax,"=IF(C4="""","""",C4-C5-C6)","=IF(D4="""","""",D4-D5-D6)","=IF(E4="""","""",E4-E5-E6)",Estimate tax with the official calculator
+Variable pay,"Amount, how it is measured, when it is paid","INR 80,000, paid yearly on targets",None,,Ask what share was paid last year
+Joining bonus,Amount and payment date,None,"INR 40,000, paid with first salary",,
+Clawback terms,Repayment period if you leave early,Not applicable,Full repayment if you leave within 12 months,,Ask whether it reduces month by month
+Employer PF and gratuity,Whether they are counted inside CTC,Inside CTC,Inside CTC,,Not monthly spending money
+Health insurance,"Who is covered, sum insured","Self, spouse, parents; INR 3 lakh",Self only; INR 2 lakh,,
+Notice period,Days during probation and after confirmation,"30 days in probation, 60 after","15 days in probation, 90 after",,Check whether buyout is allowed
+Probation,Length and what is reviewed at the end,6 months,3 months,,
+Office days per week,Written policy and who decides it,"3 fixed days (Tue, Wed, Thu)","2 days, team decides",,Recruiter claim vs written policy
+Office days in probation,Whether the rule changes early on,Same as above,5 days for the first 3 months,,
+Travel required,"Client visits, other offices, events",None,One trip a quarter,,Ask whether travel is reimbursed
+Commute hours per week,From the commute calculator sheet,8.3,3.0,,
+Commute cost per month (INR),From the commute calculator sheet,"2,838","2,462",,
+Leave days per year,Total days and how they are split,24 days,20 days plus 2 floating holidays,,
+Learning budget,Amount and what it covers,"INR 20,000 a year",None written,,Only count what is in writing
+Equity or ESOPs,"Grant, vesting, cliff, strike price, exercise window",None,"1,000 options, 4-year vesting, 1-year cliff",,Treat as a possible extra
+First salary review,Date of the first review,After 12 months,After 6 months,,
+Joining date,Does it fit my current notice period?,1 February,15 January,,
+Skills I will build,What I will learn for my next role,"SQL, dashboards, stakeholder reports","Product analytics, Python",,
+Conditions I would regret,The one term that worries me most,3 fixed office days,12-month clawback,,
+Still to get in writing,Anything promised verbally only,Variable pay history,Hybrid policy document,,

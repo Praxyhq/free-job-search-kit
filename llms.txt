@@ -15,6 +15,12 @@
 - [Newcomer job application checklist (Canada)](https://om-praxy.github.io/free-job-search-kit/kits/canada-pack/): Turn your experience from home into a Canadian-style resume, check your credentials early, and find jobs and people through official routes.
 - [First job packs: Kenya, Ghana, Nigeria and South Africa](https://om-praxy.github.io/free-job-search-kit/kits/africa-first-job-pack/): Local CV habits, the official first-job routes in each country, and the scam signs to watch for, with links to verified government sources.
 
+## Use with AI
+
+- [Prompts for every kit](https://github.com/om-praxy/free-job-search-kit/blob/main/PROMPTS.md): copy into Claude or ChatGPT
+- [Praxy Jobs MCP](https://praxy.me/mcp): live jobs, server https://praxyjobs.com/mcp, no sign-in
+- [Claude skill](https://github.com/om-praxy/free-job-search-kit/raw/main/skill/praxy-job-search-skill.zip): all guides as one skill
+
 ## Related
 
 - [Awesome job search resources](https://github.com/om-praxy/awesome-job-search-resources)

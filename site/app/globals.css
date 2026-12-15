@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Praxy Blue System (brand-kit.json colours). Fills carry dark ink text. */
+@theme {
+  --color-canvas: #f7f9ff;
+  --color-paper: #ffffff;
+  --color-ink: #0a1a36;
+  --color-petrol: #1d4fd8;
+  --color-sky: #38a3ff;
+  --color-deep: #0b2a6f;
+  --color-navy: #071530;
+  --color-tint: #e4ecfd;
+  --color-muted: #4f5d78;
+  --color-line: #dbe3f3;
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+  --animate-drift: drift 18s ease-in-out infinite alternate;
+  --animate-breathe: breathe 3.2s ease-in-out infinite;
+  --animate-rise: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes drift {
+  from { transform: translate3d(-4%, 0, 0) rotate(-6deg); }
+  to { transform: translate3d(4%, 6%, 0) rotate(-2deg); }
+}
+@keyframes breathe {
+  0%, 100% { transform: scale(1); opacity: 0.55; }
+  50% { transform: scale(1.9); opacity: 0; }
+}
+@keyframes rise {
+  /* transform only: text never waits on an animation to become visible */
+  from { transform: translateY(14px); }
+  to { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-canvas); color: var(--color-ink); }
+h1, h2, h3 { letter-spacing: -0.03em; }
+
+/* Kit body from build.py body_html(): prose, fill-in lines, checklists */
+.doc { font-size: 17px; line-height: 1.65; }
+.doc h2 { font-size: 26px; font-weight: 600; margin: 40px 0 12px; display: flex; gap: 12px; align-items: baseline; scroll-margin-top: 88px; }
+.doc h2 b { color: var(--color-petrol); font-weight: 600; }
+.doc h3 { font-size: 19px; font-weight: 600; margin: 24px 0 8px; }
+.doc p, .doc ul, .doc ol { margin: 10px 0; }
+.doc ul, .doc ol { padding-left: 22px; }
+.doc li { margin: 4px 0; }
+.doc a { color: var(--color-petrol); text-decoration: underline; text-underline-offset: 3px; }
+.doc strong { font-weight: 600; }
+.doc table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; display: block; overflow-x: auto; }
+.doc th, .doc td { border: 1px solid var(--color-line); padding: 8px 10px; text-align: left; vertical-align: top; }
+.doc th { background: var(--color-tint); font-weight: 600; }
+.doc blockquote { border-left: 3px solid var(--color-sky); background: var(--color-paper); padding: 12px 16px; border-radius: 0 12px 12px 0; margin: 14px 0; }
+.doc code { background: var(--color-tint); padding: 1px 6px; border-radius: 6px; font-size: 0.92em; overflow-wrap: anywhere; }
+.doc ul.checks { list-style: none; padding-left: 0; }
+.doc li.chk { padding-left: 30px; position: relative; }
+.doc li.chk::before { content: ""; position: absolute; left: 0; top: 5px; width: 18px; height: 18px; border: 2px solid var(--color-petrol); border-radius: 5px; }
+.doc .fill { background: var(--color-paper); border: 1px solid var(--color-line); border-radius: 16px; padding: 8px 18px; margin: 14px 0; }
+.doc .fl { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: flex-end; padding: 10px 0; }
+.doc .fl label { font-weight: 500; }
+.doc .fl span { flex: 1 1 6rem; border-bottom: 1px dashed var(--color-muted); min-height: 1.2em; }

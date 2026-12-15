@@ -1,0 +1,18 @@
+Input,How to fill it in,Offer A,Offer B,Offer C
+Office days per week,From the written hybrid policy. Use the probation rule if it is higher.,3,2,
+One-way time door to door (minutes),Time a trial trip on a working day at the hour you would really travel.,75,40,
+Buffer and waiting time per office day (minutes),"Add waiting for transport, lifts and security for both trips.",15,10,
+How I would travel,"Metro, bus, auto, cab, bike, walk or a mix.",Metro and auto,Bike,
+Cost of one one-way trip (INR),"Fare, fuel or cab cost for one direction.",60,45,
+Monthly pass or parking (INR),Any fixed monthly travel cost. Enter 0 if none.,0,"1,000",
+Other costs per office day (INR),"Food, coffee or anything you only spend on office days.",100,80,
+Travel cost reimbursed by employer (INR per month),Only what is written in the offer or policy. Enter 0 if none.,0,0,
+Commute hours per week,Calculated for you: office days x (2 x one-way minutes + buffer minutes) / 60.,"=IF(C2="""","""",ROUND(C2*(2*C3+C4)/60,1))","=IF(D2="""","""",ROUND(D2*(2*D3+D4)/60,1))","=IF(E2="""","""",ROUND(E2*(2*E3+E4)/60,1))"
+Commute cost per month (INR),Calculated for you: (office days x 2 x trip cost + office days x other costs) x 4.3 weeks + monthly pass minus reimbursement.,"=IF(C2="""","""",ROUND((C2*2*C6+C2*C8)*4.3+C7-C9,0))","=IF(D2="""","""",ROUND((D2*2*D6+D2*D8)*4.3+D7-D9,0))","=IF(E2="""","""",ROUND((E2*2*E6+E2*E8)*4.3+E7-E9,0))"
+Commute hours per year,Calculated for you: weekly hours x 46 working weeks.,"=IF(C2="""","""",ROUND(C2*(2*C3+C4)/60*46,0))","=IF(D2="""","""",ROUND(D2*(2*D3+D4)/60*46,0))","=IF(E2="""","""",ROUND(E2*(2*E3+E4)/60*46,0))"
+Latest time I can leave home,Your own limit. Note what sets it.,8:15 am (morning class until 7:45),9:00 am,
+Earliest time I need to be home,Your own limit. Note what sets it.,7:00 pm (caregiving),No fixed limit,
+Office start and end time,From the offer or the hiring manager.,9:30 am to 6:30 pm,10:00 am to 7:00 pm,
+Does the schedule fit my limits? (Y/N),Compare the two rows above with your trip time.,Y (just),Y,
+Could I keep this up for six months? (Y/N),Your honest answer after the trial trip.,Not sure,Y,
+Notes,"Anything else: night travel safety, weather, transfers.",Two transfers; crowded at 8:30 am,Rain gear needed in monsoon,

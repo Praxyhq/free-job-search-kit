@@ -1,0 +1,150 @@
+# Newcomer job application checklist (Canada)
+
+Turn your experience from home into a Canadian-style resume, check your credentials early, and find jobs and people through official routes.
+
+For: Newcomers to Canada and people preparing to move, at any career stage
+
+## Run it with the person
+
+Ask in one message, then wait:
+
+- The role I want, the province or city, and whether I am already in Canada (and my work permit type) or preparing to move
+- My CV from home, pasted as text, and where my qualifications are from
+
+1. Turn my CV into a Canadian-style resume as the kit describes: no photo, date of birth or marital status, two pages at most, results in each line, Canadian spelling and terms.
+2. Tell me which credential assessment or licensing body from the kit applies to my field and province, and the first step.
+3. Use search_jobs with my role as title, country CA, my city if given, limit 10. Open the 5 best with get_job, one at a time. For each, say if it mentions work authorisation, licensing or Canadian experience.
+4. Match my resume to the best job and list what to change for it.
+5. Give me the kit's official routes for finding jobs and people in my province, as a checklist for this week.
+6. List the jobs with employer, location and apply link.
+
+Praxy account tools you may use if connected: review_resume, tailor_resume_to_job, find_jobs.
+
+## The guide
+
+## Who this is for
+
+You have work experience, maybe years of it, and you are now applying for jobs in Canada. The skills travel. What often does not travel is the format: a resume that follows another country's rules, job titles a Canadian recruiter does not recognise, and a credential that needs checking before you can use it. This checklist covers those gaps in order.
+
+This kit does not give immigration, work permit or legal advice. For your status and your right to work, use the official [Work in Canada](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada.html) pages.
+
+Work through it like this:
+
+1. Rewrite your resume to Canadian conventions (section 1).
+2. Translate your experience into Canadian terms (section 2).
+3. Check whether your occupation is regulated (section 3).
+4. Write one strong cover letter you can adapt (section 4).
+5. Book informational interviews (section 5).
+6. Search through official and trusted sources, and screen out scams (sections 6 and 7).
+
+The **Newcomer checklist** sheet lists every task with its official link and a status column.
+
+## 1. Canadian resume conventions
+
+| Do | Leave off |
+|---|---|
+| 1 to 2 pages, one column, plain headings | Photo |
+| Name, city and province, phone, email, LinkedIn | Date of birth, age, marital status, religion, nationality |
+| A 2 to 3 line summary aimed at the job title | Social Insurance Number (SIN) |
+| Experience with results, newest first | Full street address (city and province is enough) |
+| Education with the country where you studied | Salary history |
+| Skills named the way Canadian job posts name them | "References available on request" |
+
+- **Spelling:** use Canadian spelling, such as colour, centre, labour and licence (as a noun). Set your spell checker to English (Canada).
+- **Dates:** use one format, such as "Mar 2022 to Jun 2025".
+- **Languages:** list English and French honestly. In Quebec and in federal government roles, French can matter a lot.
+- **File:** PDF unless the post asks for Word, named `Firstname-Lastname-Role.pdf`.
+
+## 2. Framing experience from abroad
+
+Recruiters sometimes say they want "Canadian experience". Often they mean proof that you can work in a Canadian workplace: clear communication, familiar tools and titles, and results they can understand. You can show much of that on paper.
+
+- **Use the Canadian job title.** Look up your occupation in the [Job Bank occupation search](https://www.jobbank.gc.ca/trend-analysis/search-occupations) and use the title Canadian employers recognise, with your original title in brackets if helpful.
+- **Explain the employer.** One line of context helps: "Regional logistics company, 400 staff, serving 3 states".
+- **Make results readable.** Give scale and outcome rather than local references a recruiter will not know. Convert currency if you mention money, or use percentages.
+- **Add Canadian activity.** Volunteering, a course, a bridging program or a short contract all count. Put them at the top of experience if they are recent.
+
+| Before | After |
+|---|---|
+| Senior Executive, Accounts, at a large firm | Accounts Payable Lead (title: Senior Executive). Managed vendor payments for a 1,200-person manufacturer; cut late payments from about 30 a month to 5 by setting up a weekly approval run in SAP |
+| Did volunteering at a community centre | Volunteer, newcomer welcome desk, Calgary (Jan 2026 to present). Greet and guide about 20 visitors each Saturday; built a shared contact sheet the staff now use |
+
+```fill
+My job title at home
+The Canadian title for the same work (from Job Bank)
+One line of context about my last employer
+My strongest result, written so anyone can understand it
+One Canadian activity I can add now
+```
+
+## 3. Credential recognition
+
+Some occupations are **regulated** in Canada, which means you need a licence or certificate from a provincial or territorial body before you can work under that title. Others are not regulated, and employers decide for themselves how to judge your education.
+
+- [ ] I have checked whether my occupation is regulated in the province where I plan to work, using the [Foreign Credential Recognition](https://www.canada.ca/en/employment-social-development/programs/foreign-credential-recognition.html) page.
+- [ ] I have found the regulatory body for my occupation and province through the [Canadian Information Centre for International Credentials (CICIC)](https://www.cicic.ca), if it is regulated.
+- [ ] I know the steps, documents, time and costs the regulator lists, from the regulator's own website.
+- [ ] I have ordered transcripts, licences and reference letters from home, with certified translations if they are not in English or French.
+- [ ] If my occupation is not regulated, I have checked on CICIC whether an education assessment would help with the employers I am targeting.
+- [ ] I have noted which jobs I can apply for now, while recognition is in progress (a related role, an assistant level, a different sector).
+
+Rules and fees change and differ by province. Treat the regulator's page as the final word.
+
+## 4. Cover letter norms
+
+Many Canadian employers still read cover letters, especially for office, public sector and non-profit roles. Keep it to one page.
+
+| Paragraph | What it does |
+|---|---|
+| Opening | The exact job title, where you saw it, and one sentence on why you fit |
+| Proof | Two results that match the post's top requirements |
+| Fit | Why this organisation: something specific and real about it |
+| Close | You would welcome a conversation, plus your phone and email |
+
+- Address a named person if you can find one; otherwise "Dear Hiring Manager" is fine.
+- Tailor every letter. A generic letter is easy to spot.
+- Do not explain your immigration story in detail. If the post asks about work authorisation, answer briefly and truthfully.
+
+## 5. Networking and informational interviews
+
+An informational interview is a short conversation, often 20 minutes, with someone working in the field you want. You ask for advice, not a job. It is one of the most common ways newcomers learn how hiring works in their field and get referred later.
+
+Message template:
+
+> Hi Priya, I am an accountant who recently moved to Ottawa, and I am learning how accounts payable teams work here. Would you have 20 minutes for a call in the next two weeks? I would value your advice on which skills and certifications matter most. Thank you.
+
+Questions to ask:
+
+- What does a normal week look like in your role?
+- Which skills or tools do Canadian employers in this field expect?
+- How did you get your first role here?
+- Is there anyone else you think I should speak with?
+
+Afterwards, send a thank-you message within a day and log the contact in your tracker. Also look at the free employment services for newcomers through the [IRCC newcomer services finder](https://ircc.canada.ca/english/newcomers/services/index.asp); many offer mentoring, resume reviews and bridging programs.
+
+## 6. Where to find jobs
+
+| Source | Best for |
+|---|---|
+| [Job Bank](https://www.jobbank.gc.ca) | The Government of Canada's job board, across all provinces |
+| [Job Bank for newcomers](https://www.jobbank.gc.ca/findajob/newcomers) | Resources and job search help aimed at newcomers |
+| [Employment Ontario](https://www.ontario.ca/page/employment-ontario) | Jobs, training and employment services in Ontario |
+| [WorkBC](https://www.workbc.ca) | Jobs and career tools in British Columbia |
+| [ALIS](https://alis.alberta.ca) | Career and job search information in Alberta |
+| [Québec emploi](https://www.quebec.ca/emploi) | Employment information and services in Quebec, in French |
+| [Settling in Canada](https://www.canada.ca/en/immigration-refugees-citizenship/services/new-immigrants/prepare-life-canada/prepare-work.html) | Official pages on preparing to work and living in Canada |
+
+Other provinces and territories have their own employment services; search for your province's official government site. Employer careers pages and LinkedIn are also worth checking directly.
+
+## 7. Spotting job scams
+
+Newcomers are targeted often. Check every offer against this list:
+
+- [ ] I found the job on the employer's own careers page or a trusted board, and the company exists.
+- [ ] Nobody asked me to pay for training, equipment, a "processing fee" or a background check.
+- [ ] Nobody sent me a cheque and asked me to send part of the money back.
+- [ ] I had a real interview before any offer.
+- [ ] I share my SIN only after I have a written job offer from an employer I have checked. See the official [SIN page](https://www.canada.ca/en/employment-social-development/services/sin.html).
+- [ ] The offer is not promising work authorisation or immigration help in return for money.
+
+If something feels wrong, stop and check the [Canadian Anti-Fraud Centre's job scam page](https://antifraudcentre-centreantifraude.ca/scams-fraudes/job-emploi-eng.htm), where you can also report it.
