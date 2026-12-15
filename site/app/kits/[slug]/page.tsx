@@ -29,8 +29,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const L = {
-  en: { free: "Free kit", pdf: "Download the PDF", drive: "PDF on Google Drive", sheet: "Google Sheet", excel: "Excel", csv: "CSV", faq: "Frequently asked questions", gh: "Source on GitHub" },
-  pt: { free: "Guia grátis", pdf: "Baixar o PDF", drive: "PDF no Google Drive", sheet: "Planilha Google", excel: "Excel", csv: "CSV", faq: "Perguntas frequentes", gh: "Código no GitHub" },
+  en: { free: "Free kit", pdf: "Download the PDF", drive: "PDF on Google Drive", sheet: "Google Sheet", excel: "Excel", csv: "CSV", faq: "Frequently asked questions", gh: "Source on GitHub", comment: "Comment" },
+  pt: { free: "Guia grátis", pdf: "Baixar o PDF", drive: "PDF no Google Drive", sheet: "Planilha Google", excel: "Excel", csv: "CSV", faq: "Perguntas frequentes", gh: "Código no GitHub", comment: "Comente" },
 };
 
 export default async function KitPage({ params }: Props) {
@@ -82,7 +82,7 @@ export default async function KitPage({ params }: Props) {
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 pb-12 pt-12 md:grid-cols-[1.3fr_0.7fr]">
           <div className="animate-rise">
             <p className="text-sm font-semibold uppercase tracking-[0.08em] text-petrol">
-              {t.free} · Comment {k.keyword}
+              {t.free} · {t.comment} {k.keyword}
             </p>
             <h1 className="mt-3 text-4xl font-semibold leading-[1.05] sm:text-5xl">{k.title}</h1>
             <p className="mt-4 max-w-xl text-lg text-muted">{k.tagline}</p>
