@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://om-praxy.github.io/free-job-search-kit/sitemap.xml

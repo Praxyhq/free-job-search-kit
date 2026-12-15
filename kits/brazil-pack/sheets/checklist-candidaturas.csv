@@ -1,0 +1,6 @@
+Data,Empresa,Vaga,Fonte da vaga,Link da vaga,Tipo de contrato,Versão do currículo enviada,Empresa conferida no site oficial?,Pediram dinheiro?,Status,Próximo passo,Data do próximo passo,Contato,Observações
+02/02/2027,Loja Exemplo Ltda (fictícia),Assistente administrativo,Sine (gov.br),,CLT,Nome-Sobrenome-Assistente-Administrativo.pdf,Sim,Não,Enviado,Ligar para confirmar recebimento,09/02/2027,,Vaga presencial no centro
+03/02/2027,Empresa Modelo S.A. (fictícia),Estágio em marketing,Gupy,,Estágio,Nome-Sobrenome-Estagio-Marketing.pdf,Sim,Não,Teste online feito,Aguardar resultado do teste,10/02/2027,,Teste de lógica e redação
+05/02/2027,Agência Teste (fictícia),Analista de atendimento,LinkedIn,,PJ,Nome-Sobrenome-Atendimento.pdf,Sim,Não,Entrevista marcada,"Preparar 2 histórias STAR e perguntar sobre contrato",12/02/2027,Recrutadora (nome no LinkedIn),Confirmar por escrito se é CLT ou PJ
+06/02/2027,Vagas Rápidas (fictícia),Avaliador de produtos,WhatsApp,,Não informado,,Não,Sim,Descartado,Nenhum,,,"Pediram taxa de cadastro: golpe, não enviei dados"
+08/02/2027,Comércio Exemplo ME (fictícia),Vendedor,Vagas.com,,CLT,Nome-Sobrenome-Vendedor.pdf,Sim,Não,Dinâmica de grupo,Chegar 15 minutos antes,15/02/2027,,Levar documento com foto
