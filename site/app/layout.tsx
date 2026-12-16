@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import { Footer, Header } from "@/components/Chrome";
-import { site } from "@/lib/data";
+import { BASE, site } from "@/lib/data";
 import "./globals.css";
 
 const outfit = localFont({ src: "./fonts/outfit-latin.woff2", variable: "--font-outfit", weight: "100 900", display: "swap" });
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.siteUrl),
   title: { default: title, template: "%s | Praxy" },
   description,
-  icons: { icon: "/icon.png" },
+  icons: { icon: `${BASE}/icon.png` },
   alternates: { canonical: "/" },
   openGraph: { type: "website", siteName: "Praxy", title, description, images: ["/banner.png"] },
   twitter: { card: "summary_large_image", title, description, images: ["/banner.png"] },

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Faq, Hairlines, JsonLd } from "@/components/Chrome";
 import { Connectors } from "@/components/Connectors";
 import { PromptRunner } from "@/components/PromptRunner";
-import { ORG, site } from "@/lib/data";
+import { BASE, ORG, site } from "@/lib/data";
 
 const WAYS = [
   { n: "01", h: "Read and print", p: "Every kit is a printable PDF with fill-in pages, plus spreadsheet templates for Excel and Google Sheets." },
@@ -56,7 +56,7 @@ export default function Home() {
           </div>
           <div className="relative mx-auto w-56 sm:w-72 md:w-full">
             <div aria-hidden className="absolute inset-6 -z-10 rounded-full bg-tint blur-2xl" />
-            <Image src="/praxy-standing-blue.png" alt="" width={480} height={480} priority className="h-auto w-full" />
+            <Image src={`${BASE}/praxy-standing-blue.png`} alt="" width={480} height={480} priority className="h-auto w-full" />
           </div>
         </div>
       </section>
@@ -94,7 +94,7 @@ export default function Home() {
                 style={{ animationDelay: `${i * 60}ms` }}
               >
                 <div className="relative aspect-[4/3] overflow-hidden bg-tint">
-                  <Image src={`/kits/${k.slug}/cover.png`} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]" />
+                  <Image src={`${BASE}/kits/${k.slug}/cover.png`} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]" />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.08em] text-petrol">Comment {k.keyword}</p>
@@ -116,7 +116,7 @@ export default function Home() {
             <Connectors />
           </div>
           <p className="mt-4 text-sm text-muted">
-            Prefer it built in? Add the <a href="/praxy-job-search-skill.zip" className="font-medium text-petrol underline underline-offset-4">Praxy job search skill</a>{" "}
+            Prefer it built in? Add the <a href={`${BASE}/praxy-job-search-skill.zip`} className="font-medium text-petrol underline underline-offset-4">Praxy job search skill</a>{" "}
             to Claude (Settings, Capabilities, Skills) and it uses all ten kits without a prompt.
           </p>
         </section>

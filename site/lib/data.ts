@@ -35,6 +35,9 @@ export const site = raw as {
   kits: Kit[];
 };
 
+// Served at praxy.me/resources through the landing proxy. Must match basePath in next.config.ts.
+export const BASE = "/resources";
+
 export const getKit = (slug: string) => site.kits.find((k) => k.slug === slug);
 
 export const ORG = { "@type": "Organization", name: "Praxy", url: "https://praxy.me", logo: `${site.siteUrl}/praxy-wordmark-ink.svg` };

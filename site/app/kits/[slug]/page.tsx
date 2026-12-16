@@ -3,7 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Faq, Hairlines, JsonLd } from "@/components/Chrome";
 import { PromptRunner } from "@/components/PromptRunner";
-import { ORG, getKit, site } from "@/lib/data";
+import { BASE, ORG, getKit, site } from "@/lib/data";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -39,6 +39,7 @@ export default async function KitPage({ params }: Props) {
   const t = k.lang === "pt-BR" ? L.pt : L.en;
   const url = `${site.siteUrl}/kits/${k.slug}`;
   const base = `/kits/${k.slug}`;
+  const files = `${BASE}${base}`;
 
   return (
     <main lang={k.lang}>
@@ -87,7 +88,7 @@ export default async function KitPage({ params }: Props) {
             <h1 className="mt-3 text-4xl font-semibold leading-[1.05] sm:text-5xl">{k.title}</h1>
             <p className="mt-4 max-w-xl text-lg text-muted">{k.tagline}</p>
             <div className="mt-7 flex flex-wrap gap-2">
-              <a href={`${base}/${k.slug}.pdf`} download className="rounded-full bg-petrol px-5 py-3 font-semibold text-white">
+              <a href={`${files}/${k.slug}.pdf`} download className="rounded-full bg-petrol px-5 py-3 font-semibold text-white">
                 {t.pdf}
               </a>
               {k.drive && (
@@ -104,14 +105,14 @@ export default async function KitPage({ params }: Props) {
                 <li key={s.stem} className="flex flex-wrap items-center gap-x-3 gap-y-1">
                   <span className="font-medium">{s.label}:</span>
                   {s.gsheet && <a className="text-petrol underline underline-offset-4" href={s.gsheet}>{t.sheet}</a>}
-                  <a className="text-petrol underline underline-offset-4" href={`${base}/${s.stem}.xlsx`} download>{t.excel}</a>
-                  <a className="text-petrol underline underline-offset-4" href={`${base}/${s.stem}.csv`} download>{t.csv}</a>
+                  <a className="text-petrol underline underline-offset-4" href={`${files}/${s.stem}.xlsx`} download>{t.excel}</a>
+                  <a className="text-petrol underline underline-offset-4" href={`${files}/${s.stem}.csv`} download>{t.csv}</a>
                 </li>
               ))}
             </ul>
           </div>
           <div className="relative mx-auto w-64 md:w-full">
-            <Image src={`${base}/cover.png`} alt={`${k.title} PDF cover`} width={720} height={960} priority className="h-auto w-full rotate-2 rounded-2xl border border-line shadow-[0_30px_70px_-40px_#0b2a6f]" />
+            <Image src={`${files}/cover.png`} alt={`${k.title} PDF cover`} width={720} height={960} priority className="h-auto w-full rotate-2 rounded-2xl border border-line shadow-[0_30px_70px_-40px_#0b2a6f]" />
           </div>
         </div>
       </section>
@@ -125,7 +126,7 @@ export default async function KitPage({ params }: Props) {
             <div className="sticky top-24 rounded-3xl border border-line bg-paper p-5 text-sm">
               <p className="font-semibold">{k.title}</p>
               <a href="#prompt" className="mt-3 block text-petrol underline underline-offset-4">{k.lang === "pt-BR" ? "Copiar o prompt" : "Copy the prompt"}</a>
-              <a href={`${base}/${k.slug}.pdf`} download className="mt-2 block text-petrol underline underline-offset-4">{t.pdf}</a>
+              <a href={`${files}/${k.slug}.pdf`} download className="mt-2 block text-petrol underline underline-offset-4">{t.pdf}</a>
               <a href={k.github} className="mt-2 block text-petrol underline underline-offset-4">{t.gh}</a>
             </div>
           </aside>
