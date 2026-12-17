@@ -15,7 +15,8 @@ export const metadata: Metadata = {
   title: { default: title, template: "%s | Praxy" },
   description,
   icons: { icon: `${BASE}/icon.png` },
-  alternates: { canonical: "/" },
+  // Absolute: a relative "/" renders the base with a trailing slash, which 308s.
+  alternates: { canonical: site.siteUrl },
   openGraph: { type: "website", siteName: "Praxy", title, description, images: ["/banner.png"] },
   twitter: { card: "summary_large_image", title, description, images: ["/banner.png"] },
 };
