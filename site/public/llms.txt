@@ -20,4 +20,4 @@
 - [All prompts](https://praxy.me/resources/prompts)
 - [Claude skill with all ten kits](https://praxy.me/resources/praxy-job-search-skill.zip)
 - [Connector setup](https://praxy.me/mcp)
-- [Source on GitHub](https://github.com/om-praxy/free-job-search-kit)
+- [Source on GitHub](https://github.com/Praxyhq/free-job-search-kit)

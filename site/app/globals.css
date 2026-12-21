@@ -46,6 +46,8 @@ h1, h2, h3 { letter-spacing: -0.03em; }
 .doc h3 { font-size: 19px; font-weight: 600; margin: 24px 0 8px; }
 .doc p, .doc ul, .doc ol { margin: 10px 0; }
 .doc ul, .doc ol { padding-left: 22px; }
+.doc ul { list-style: disc; }
+.doc ol { list-style: decimal; }
 .doc li { margin: 4px 0; }
 .doc a { color: var(--color-petrol); text-decoration: underline; text-underline-offset: 3px; }
 .doc strong { font-weight: 600; }

@@ -7,8 +7,8 @@ import { BASE, ORG, getKit, site } from "@/lib/data";
 
 type Props = { params: Promise<{ slug: string }> };
 
-// All slugs are prerendered by generateStaticParams, so there is no runtime URL data to wait on.
-export const instant = false;
+// Unknown slugs are a real 404, not a 200 "not found" page.
+export const dynamicParams = false;
 
 export function generateStaticParams() {
   return site.kits.map((k) => ({ slug: k.slug }));
@@ -29,8 +29,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const L = {
-  en: { free: "Free kit", pdf: "Download the PDF", drive: "PDF on Google Drive", sheet: "Google Sheet", excel: "Excel", csv: "CSV", faq: "Frequently asked questions", gh: "Source on GitHub", comment: "Comment" },
-  pt: { free: "Guia grátis", pdf: "Baixar o PDF", drive: "PDF no Google Drive", sheet: "Planilha Google", excel: "Excel", csv: "CSV", faq: "Perguntas frequentes", gh: "Código no GitHub", comment: "Comente" },
+  en: { free: "Free kit", pdf: "Download the PDF", sheet: "Google Sheet", excel: "Excel", csv: "CSV", faq: "Frequently asked questions", gh: "Source on GitHub", comment: "Comment" },
+  pt: { free: "Guia grátis", pdf: "Baixar o PDF", sheet: "Planilha Google", excel: "Excel", csv: "CSV", faq: "Perguntas frequentes", gh: "Código no GitHub", comment: "Comente" },
 };
 
 export default async function KitPage({ params }: Props) {
@@ -91,11 +91,6 @@ export default async function KitPage({ params }: Props) {
               <a href={`${files}/${k.slug}.pdf`} download className="rounded-full bg-petrol px-5 py-3 font-semibold text-white">
                 {t.pdf}
               </a>
-              {k.drive && (
-                <a href={k.drive} className="rounded-full border border-line bg-paper px-5 py-3 font-medium hover:border-petrol">
-                  {t.drive}
-                </a>
-              )}
               <a href="#prompt" className="rounded-full border border-petrol bg-tint px-5 py-3 font-semibold text-petrol">
                 {k.lang === "pt-BR" ? "Usar com IA" : "Use it with AI"}
               </a>

@@ -4,22 +4,22 @@
 
 ## Kits
 
-- [Resume and application kit](https://om-praxy.github.io/free-job-search-kit/kits/resume-kit/): A one-page CV that shows proof, bullets you can adapt in minutes, and a 10-point check before you hit send.
-- [Job application tracker](https://om-praxy.github.io/free-job-search-kit/kits/tracker-kit/): A weekly job-search rhythm, a tracker that logs every application and its next step, and a sources map that tells you where to look and how to check a job is real.
-- [Interview prep kit](https://om-praxy.github.io/free-job-search-kit/kits/interview-kit/): Six STAR stories you can tell in two minutes, a rubric to score them, and checklists for video, recorded, walk-in and assessment centre interviews.
-- [Offer and salary kit](https://om-praxy.github.io/free-job-search-kit/kits/offer-kit/): Read an offer line by line, work out what reaches your bank account, negotiate once and politely, and check the commute before you sign.
-- [Remote job kit](https://om-praxy.github.io/free-job-search-kit/kits/remote-kit/): Check you are ready for remote work, read what a "remote" post really allows, work out your time-zone overlap, spot a job scam, and show you can work in writing.
-- [Outreach and networking kit](https://om-praxy.github.io/free-job-search-kit/kits/outreach-kit/): Short, specific messages to recruiters and hiring managers, a plan for hiring events, a first-client kit for freelancers, and a one-week sprint to build proof people can click.
-- [India first-job and city pack](https://om-praxy.github.io/free-job-search-kit/kits/india-pack/): The Indian hiring words decoded, the official government job portals, a safe walk-in routine, and free hiring guides for 13 cities and regions.
-- [Guia de currículo e entrevista](https://om-praxy.github.io/free-job-search-kit/kits/brazil-pack/): Um currículo no padrão brasileiro que mostra resultado, um checklist antes de enviar e um roteiro de entrevista com o método STAR.
-- [Newcomer job application checklist (Canada)](https://om-praxy.github.io/free-job-search-kit/kits/canada-pack/): Turn your experience from home into a Canadian-style resume, check your credentials early, and find jobs and people through official routes.
-- [First job packs: Kenya, Ghana, Nigeria and South Africa](https://om-praxy.github.io/free-job-search-kit/kits/africa-first-job-pack/): Local CV habits, the official first-job routes in each country, and the scam signs to watch for, with links to verified government sources.
+- [Resume and application kit](https://praxy.me/resources/kits/resume-kit): A one-page CV that shows proof, bullets you can adapt in minutes, and a 10-point check before you hit send.
+- [Job application tracker](https://praxy.me/resources/kits/tracker-kit): A weekly job-search rhythm, a tracker that logs every application and its next step, and a sources map that tells you where to look and how to check a job is real.
+- [Interview prep kit](https://praxy.me/resources/kits/interview-kit): Six STAR stories you can tell in two minutes, a rubric to score them, and checklists for video, recorded, walk-in and assessment centre interviews.
+- [Offer and salary kit](https://praxy.me/resources/kits/offer-kit): Read an offer line by line, work out what reaches your bank account, negotiate once and politely, and check the commute before you sign.
+- [Remote job kit](https://praxy.me/resources/kits/remote-kit): Check you are ready for remote work, read what a "remote" post really allows, work out your time-zone overlap, spot a job scam, and show you can work in writing.
+- [Outreach and networking kit](https://praxy.me/resources/kits/outreach-kit): Short, specific messages to recruiters and hiring managers, a plan for hiring events, a first-client kit for freelancers, and a one-week sprint to build proof people can click.
+- [India first-job and city pack](https://praxy.me/resources/kits/india-pack): The Indian hiring words decoded, the official government job portals, a safe walk-in routine, and free hiring guides for 13 cities and regions.
+- [Guia de currículo e entrevista](https://praxy.me/resources/kits/brazil-pack): Um currículo no padrão brasileiro que mostra resultado, um checklist antes de enviar e um roteiro de entrevista com o método STAR.
+- [Newcomer job application checklist (Canada)](https://praxy.me/resources/kits/canada-pack): Turn your experience from home into a Canadian-style resume, check your credentials early, and find jobs and people through official routes.
+- [First job packs: Kenya, Ghana, Nigeria and South Africa](https://praxy.me/resources/kits/africa-first-job-pack): Local CV habits, the official first-job routes in each country, and the scam signs to watch for, with links to verified government sources.
 
 ## Use with AI
 
-- [Prompts for every kit](https://github.com/om-praxy/free-job-search-kit/blob/main/PROMPTS.md): copy into Claude or ChatGPT
+- [Prompts for every kit](https://github.com/Praxyhq/free-job-search-kit/blob/main/PROMPTS.md): copy into Claude or ChatGPT
 - [Praxy Jobs MCP](https://praxy.me/mcp): live jobs, server https://praxyjobs.com/mcp, no sign-in
-- [Claude skill](https://github.com/om-praxy/free-job-search-kit/raw/main/skill/praxy-job-search-skill.zip): all guides as one skill
+- [Claude skill](https://github.com/Praxyhq/free-job-search-kit/raw/main/skill/praxy-job-search-skill.zip): all guides as one skill
 
 ## Related
 
